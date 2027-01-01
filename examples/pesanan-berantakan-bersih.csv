@@ -1,0 +1,8 @@
+﻿Nama Pelanggan,No. WhatsApp,Email,Produk,Jumlah,Total Harga,Tanggal,Kota,telepon_asli,harga_asli
+Budi Santoso,6281234567890,budi.santoso@email.com,Kebab Original,2,30000,2027-01-01,Gresik,0812-3456-7890,"Rp. 30.000,-"
+Sari Wulandari,6285711112222,sari@example.com,Kebab Jumbo,1,75000,2027-01-01,Surabaya,+62 857 1111 2222,75k
+Andi Pratama,6285733344455,andi@example.com,Es Teh Manis,3,15000,2027-01-02,Sidoarjo,85733344455,"15,000"
+Siti Aminah,6281388889999,siti@example.com,Kebab Jumbo,2,44000,2027-01-05,Gresik,0813 8888 9999,"Rp. 44.000,-"
+PT Maju Jaya,6285712123434,order@majujaya.co.id,Kebab Original,10,150000,2027-01-08,Surabaya,6285712123434,Rp 150.000
+Sari Wulandari,6285711112222,sari@example.com,Kentang Goreng,1,12000,2027-01-09,Surabaya,085711112222,Rp 12.000
+Fajar Nugroho,,fajar@example.com,Es Teh Manis,2,10000,2027-01-10,Gresik,,Rp 10.000

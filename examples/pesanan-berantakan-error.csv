@@ -1,0 +1,7 @@
+﻿baris,alasan,Nama Pelanggan,No. WhatsApp,Email,Produk,Jumlah,Total Harga,Tanggal,Kota
+5,email tidak valid: 'dewi@@example',Dewi Lestari,0857 4444 5555,dewi@@example,Kebab Keju,1,Rp 18.000,03-01-2027,lamongan
+6,panjang nomor telepon tidak valid (8 digit),Rudi Hartono,0812-777,rudi@example.com,Kentang Goreng,2,Rp 24.000,04/01/2027,gresik
+7,duplikat dari baris 2,  budi   santoso ,0812-3456-7890,Budi.Santoso@Email.com,Kebab Original,2,"Rp. 30.000,-",01/01/2027,gresik
+9,nama kosong,,0819 1234 5678,noname@example.com,Es Teh Manis,1,5000,06/01/2027,gresik
+10,harga tidak dapat dibaca: 'tiga puluh ribu'; jumlah tidak valid: 'dua',Agus Salim,0856-1234-5678,agus@example.com,Kebab Original,dua,tiga puluh ribu,07/01/2027,mojokerto
+11,tanggal tidak dikenali: '32/01/2027',Rina Marlina,081234509876,rina@example.com,Kebab Keju,1,"1,5jt",32/01/2027,surabaya

@@ -1,0 +1,28 @@
+{
+  "rows_input": 13,
+  "rows_clean": 7,
+  "rows_invalid": 5,
+  "rows_duplicate": 1,
+  "columns_detected": {
+    "name": "Nama Pelanggan",
+    "email": "Email",
+    "price": "Total Harga",
+    "qty": "Jumlah",
+    "date": "Tanggal",
+    "city": "Kota",
+    "product": "Produk",
+    "phone": "No. WhatsApp"
+  },
+  "changes": {
+    "nama_dirapikan": 5,
+    "telepon_dinormalisasi": 10,
+    "harga_diparse": 11,
+    "tanggal_dinormalisasi": 10,
+    "email_dinormalisasi": 2
+  },
+  "input": "./samples/pesanan-berantakan.csv",
+  "clean_csv": "./examples/pesanan-berantakan-bersih.csv",
+  "error_csv": "./examples/pesanan-berantakan-error.csv",
+  "generated_at": "2027-01-01T11:24:05+07:00",
+  "tool": "excel-csv-cleaner-umkm 1.0.0"
+}
